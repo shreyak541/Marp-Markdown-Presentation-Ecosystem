@@ -1,0 +1,118 @@
+/* ========================================
+   Custom Theme for Product Documentation
+   ======================================== */
+
+@import 'default';
+
+section {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 28px;
+  padding: 60px 80px;
+}
+
+h1 {
+  color: #ffffff;
+  font-size: 3em;
+  font-weight: bold;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  border-bottom: 4px solid #ffd700;
+  padding-bottom: 20px;
+  margin-bottom: 30px;
+}
+
+h2 {
+  color: #ffd700;
+  font-size: 2.2em;
+  font-weight: 600;
+  margin-top: 40px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+h3 {
+  color: #ffeb3b;
+  font-size: 1.6em;
+  font-weight: 500;
+}
+
+a {
+  color: #ffeb3b;
+  text-decoration: underline;
+}
+
+code {
+  background: rgba(0, 0, 0, 0.3);
+  color: #ffd700;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-family: 'Consolas', 'Monaco', monospace;
+}
+
+pre {
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+pre code {
+  background: transparent;
+  color: #f8f8f2;
+}
+
+blockquote {
+  border-left: 5px solid #ffd700;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px 20px;
+  margin: 20px 0;
+  font-style: italic;
+}
+
+ul, ol {
+  margin: 20px 0;
+}
+
+li {
+  margin: 10px 0;
+}
+
+table {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th {
+  background: rgba(0, 0, 0, 0.3);
+  color: #ffd700;
+  font-weight: bold;
+}
+
+td, th {
+  padding: 12px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Lead class for title slides */
+section.lead {
+  text-align: center;
+  justify-content: center;
+}
+
+section.lead h1 {
+  font-size: 4em;
+  border-bottom: none;
+}
+
+/* Footer styling */
+footer {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.7em;
+}
+
+/* Page number styling */
+section::after {
+  color: rgba(255, 255, 255, 0.8);
+  font-weight: bold;
+}
